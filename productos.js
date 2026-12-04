@@ -66,7 +66,7 @@ window.productos = [
     { titulo: 'Villains on the Payroll · Inglés 4º ESO B1 · Halloween', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/mnxtaf', area: 'ESO', nivel: null, novedad: false },
     { titulo: 'Aura Farming Classroom Pack · 4º ESO', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/erktjd', area: 'ESO', nivel: null, novedad: false },
     { titulo: 'Relative Clauses Review Pack · A2+/B1 · Moodle ready', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/nybmwr', area: 'ESO', nivel: null, novedad: false },
-    { titulo: 'The Empty Chair · Narrative Writing Pack · Inglés 4º ESO B1', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/obgddp', area: 'ESO', nivel: null, novedad: true },
+    { titulo: 'The Empty Chair · Narrative Writing Pack · Inglés 4º ESO B1', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/obgddp', area: 'ESO', nivel: null, novedad: false },
 
      // === 1º ESO ATENCIÓN EDUCATIVA ===
     { titulo: 'Juegos de cartas · Sesión completa de Atención Educativa', tipo: 'gratis', enlace: 'https://mariasantulario-svg.github.io/Atencion_Educativa_1ESO_sesion_juegos_de_cartas.docx', area: '1º ESO Atención Educativa', nivel: null, novedad: false },
@@ -74,4 +74,5 @@ window.productos = [
     // === PAU: novedad más reciente (va al final del archivo para salir la primera en What's New) ===
     { titulo: 'Earning Below Your Rent · Simulacre PAU Catalunya + Extra Scaffolding', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/yowoqg', area: 'PAU', nivel: null, novedad: true },
     { titulo: 'Earning Below Your Rent · Simulacro PAU Comunitat Valenciana + Extra Scaffolding', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/yvvtpc', area: 'PAU', nivel: null, novedad: true },
+    { titulo: 'The Christmas Party Files · Speaking para FP · A2+/B1', tipo: 'gratis', enlace: 'https://mariasantulario-svg.github.io/the-christmas-party-files.html', area: 'Transversal', nivel: null, novedad: true },
   ];
