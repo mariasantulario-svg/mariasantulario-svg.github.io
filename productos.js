@@ -73,7 +73,10 @@ window.productos = [
 
     // === PAU: novedad más reciente (va al final del archivo para salir la primera en What's New) ===
     { titulo: 'Earning Below Your Rent · Simulacre PAU Catalunya + Extra Scaffolding', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/yowoqg', area: 'PAU', nivel: null, novedad: false },
-    { titulo: 'Earning Below Your Rent · Simulacro PAU Comunitat Valenciana + Extra Scaffolding', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/yvvtpc', area: 'PAU', nivel: null, novedad: true },
+    { titulo: 'Earning Below Your Rent · Simulacro PAU Comunitat Valenciana + Extra Scaffolding', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/yvvtpc', area: 'PAU', nivel: null, novedad: false },
     { titulo: 'The Christmas Party Files · Speaking para FP · A2+/B1', tipo: 'gratis', enlace: 'https://mariasantulario-svg.github.io/the-christmas-party-files.html', area: 'Transversal', nivel: null, novedad: true },
     { titulo: 'Love Yourself · Relative Clauses con una canción · Inglés 4º ESO B1', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/mkutbx', area: 'ESO', nivel: null, novedad: true },
+
+    // === ELECTRICIDAD: novedad más reciente ===
+    { titulo: 'English for Electricians · FP Básica · Term 2', tipo: 'pago', enlace: 'https://mariasantuario.gumroad.com/l/english-for-electricians-term2', area: 'Electricidad y Electrónica', nivel: 'Básica', novedad: true },
   ];
